@@ -1,0 +1,9 @@
+# Sample 3D/CAD files (large & non-source)
+sample/
+
+# Old version archives/backups
+versions/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
